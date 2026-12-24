@@ -18,11 +18,11 @@ AAAI has yet to announce the start time and room. Times below show hours and min
 | Elapsed time | Session |
 | --- | --- |
 | 0:00–0:15 | **Physical AI in a manipulation task** |
-| 0:15–0:55 | **Reason · Symbolic task planning** |
-| 0:55–1:45 | **Plan · Motion and feasibility** |
+| 0:15–0:55 | **Symbolic task planning** |
+| 0:55–1:45 | **Motion and feasibility** |
 | 1:45–2:15 | **Break** |
-| 2:15–2:55 | **Act · Perception and execution** |
-| 2:55–3:40 | **Lab · Putting the pieces together** |
+| 2:15–2:55 | **Perception and execution** |
+| 2:55–3:40 | **Putting the pieces together** |
 | 3:40–4:00 | **Discussion and Q&A** |
 
 Registration through [AAAI-27](https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/) is required.
