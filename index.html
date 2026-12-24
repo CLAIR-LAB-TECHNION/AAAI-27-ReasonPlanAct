@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reason. Plan. Act. | AAAI-27 Tutorial TH03</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#08275b;font:17px/1.55 system-ui,sans-serif}
+main,nav,footer{width:min(1080px,90%);margin:auto}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px 0}
+a{color:#006a47;font-weight:650;text-underline-offset:4px}
+nav b,small{text-transform:uppercase;font-weight:800;letter-spacing:.1em;font-size:13px}
+nav b span,small,h1 span{color:#007548}
+header{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:5%;padding:36px 0}
+header img{width:100%;height:100%;min-height:280px;object-fit:cover;border-radius:14px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(36px,5vw,64px);line-height:1.08;letter-spacing:-.055em;margin:14px 0}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.035em}
+h3{font-size:20px}
+p{color:#43536a}
+.lead{font-size:clamp(21px,2vw,27px);font-weight:650;line-height:1.28;color:#08275b;margin-bottom:22px}
+aside{border-left:4px solid #009d61;background:#eff8f4;padding:18px 24px;margin:0 0 38px}
+aside p{margin-top:6px}
+section>p{max-width:750px;margin:4px 0 22px}
+article{display:grid;grid-template-columns:165px 1fr;gap:16px;border-top:1px solid #dce7e2;padding:20px 12px}
+article b{font-variant-numeric:tabular-nums;color:#007548}
+article p{margin-top:3px}
+.break{background:#eff8f4}
+footer{border-top:2px solid #08275b;margin-top:20px;font-size:15px}
+@media(max-width:760px){header,article{grid-template-columns:1fr;gap:6px}header{padding:15px 0 22px}header img{height:210px;min-height:0;margin-top:14px}article{padding:16px 4px}nav{font-size:14px}}
+@media print{header img,nav{display:none}header{display:block;padding:8px 0}body,article h3{font-size:12px}article{padding:6px}aside{margin-bottom:8px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<nav><b>CLAIR <span>Lab</span> / Technion</b><a href="#schedule">Schedule ↓</a><a href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/list/#th03">AAAI-27 ↗</a></nav>
+<main>
+<header>
+<div>
+<small>AAAI-27 &nbsp; / &nbsp; Tutorial &amp; Lab TH03</small>
+<h1>Reason. Plan. <span>Act.</span></h1>
+<p class="lead">Physical AI through the Lens of Task and Motion Planning</p>
+<p>A robot can plan to pick up a mug. Can its gripper reach the handle? How will it know whether the grasp succeeded? In this half-day tutorial and lab, we use a single manipulation task to connect symbolic planning, robot motion, perception and learning. No prior robotics experience is required.</p>
+</div>
+<img src="../assets/clair-lab-robots.jpg" alt="Robotic arms at the Technion CLAIR Lab">
+</header>
+<aside><strong>Tuesday, February 16, 2027 · Morning · Montréal, Canada</strong>
+<p>Dr. Sarah Keren · <a href="https://clair.cs.technion.ac.il/">CLAIR Lab</a>, Technion · <a href="mailto:sarahk@technion.ac.il">sarahk@technion.ac.il</a></p></aside>
+<section id="schedule">
+<small>Half-day tutorial · 4 hours</small>
+<h2>Proposed schedule</h2>
+<p>AAAI has yet to announce the start time and room. Times below show hours and minutes from the start of the tutorial.</p>
+<article><div><b>0:00–0:15</b><br><small>15 min</small></div><div><h3>Physical AI in a manipulation task</h3><p>How can a robot retrieve a mug when another object blocks its grasp?</p></div></article>
+<article><div><b>0:15–0:55</b><br><small>40 min</small></div><div><h3>Reason · Symbolic task planning</h3><p>Model the objects, actions and goal. Compare plans that move the obstacle or leave it in place.</p></div></article>
+<article><div><b>0:55–1:45</b><br><small>50 min</small></div><div><h3>Plan · Motion and feasibility</h3><p>Test candidate grasps and collision-free paths. Revise the task plan when a motion fails.</p></div></article>
+<article class="break"><div><b>1:45–2:15</b><br><small>30 min</small></div><div><h3>Break</h3></div></article>
+<article><div><b>2:15–2:55</b><br><small>40 min</small></div><div><h3>Act · Perception and execution</h3><p>Update the robot’s estimate of the scene after a grasp. Decide when to observe again or replan.</p></div></article>
+<article><div><b>2:55–3:40</b><br><small>45 min</small></div><div><h3>Lab · Putting the pieces together</h3><p>Work through the mug retrieval task. Try a learned grasp proposal and check whether the robot can execute it.</p></div></article>
+<article><div><b>3:40–4:00</b><br><small>20 min</small></div><div><h3>Discussion and Q&amp;A</h3><p>Which decisions can we learn from data, and which constraints should the planner verify?</p></div></article>
+</section>
+</main>
+<footer><a href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/">Official AAAI schedule ↗</a><a href="https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/">Register with AAAI ↗</a><a href="https://github.com/CLAIR-LAB-TECHNION/physical-ai-workshop/tree/main/aaai-27">View on GitHub ↗</a></footer>
+</body>
+</html>
